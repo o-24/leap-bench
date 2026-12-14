@@ -1,0 +1,25 @@
+{
+  "name": "leap-bench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "stories": "bun src/world/stories/cli.ts",
+    "agent": "bun src/agent/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "eval-run": "bun src/run/runner.ts",
+    "control-room": "cd control-room && bun run dev",
+    "control-room:mock": "cd control-room && LEAP_HOST_URL=http://127.0.0.1:7071 LEAP_HOST_PORT=7071 LEAP_HOST_NAME=mock LEAP_DATA_DIR=data/mock/runs LEAP_RUN_NOTES_FILE=../data/mock/run-notes.json LEAP_AUTO_RESTART=0 LEAP_WATCHER=0 LLM_BASE_URL=http://127.0.0.1:9/v1 LLM_API_KEY=mock bun run dev",
+    "mock:runs": "bun scripts/mock-runs.ts",
+    "host": "bun src/host/index.ts",
+    "host:local": "LEAP_RUN_MODE=process bun src/host/index.ts",
+    "runner:build": "docker build -t leap-runner ."
+  },
+  "dependencies": {
+    "node-html-markdown": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.7.2"
+  }
+}

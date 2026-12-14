@@ -1,0 +1,12 @@
+.env
+node_modules/
+data/*.db
+data/*.db-*
+data/runs/
+data/host.log
+.DS_Store
+dist/
+data/*.tgz
+data/*.log
+data/run-notes.json
+data/mock/

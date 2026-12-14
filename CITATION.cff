@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use LEAP or build on it, please cite it or link back to this repository."
+title: "LEAP: a long-horizon agent benchmark run by on-call operators"
+type: software
+authors:
+  - alias: "o-24"
+repository-code: "https://github.com/o-24/leap-bench"
+url: "https://rlrw.net/posts/leap"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-13
+keywords:
+  - AI safety
+  - agent evaluation
+  - benchmark
+  - evaluation awareness
